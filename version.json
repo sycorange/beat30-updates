@@ -1,9 +1,12 @@
 {
- "version": 47,
+ "version": 48,
  "base": "0.46",
- "size": 352844,
- "sha256": "69877c63fb121bfae8eb45b1ce74a14e598151caa98f445816414ef02993d5dc",
+ "size": 474144,
+ "sha256": "2a9b7cef4506306aa6c56efb1176266b3dd1714c45dc5f7da874fcfe314633df",
  "news": [
-  "The game now updates itself"
+  "Real rain: wet streets, puddles, splashes",
+  "Lamps and sirens shine in the road",
+  "The wipers clean your windshield",
+  "Slow PC? Options, Rain: simple"
  ]
 }
