@@ -1,12 +1,11 @@
 {
- "version": 48,
+ "version": 49,
  "base": "0.46",
- "size": 474144,
- "sha256": "2a9b7cef4506306aa6c56efb1176266b3dd1714c45dc5f7da874fcfe314633df",
+ "size": 501948,
+ "sha256": "fc33d99d8bcf83ee405762fc7170de766a36cac63ee6601043c9c85ac696e8d5",
  "news": [
-  "Real rain: wet streets, puddles, splashes",
-  "Lamps and sirens shine in the road",
-  "The wipers clean your windshield",
-  "Slow PC? Options, Rain: simple"
+  "Houses: you now look through your own eyes. C switches to the view from behind.",
+  "Your body and the camera stay together.",
+  "No more getting caught on door frames, furniture and stairs."
  ]
 }
