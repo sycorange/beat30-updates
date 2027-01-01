@@ -1,11 +1,10 @@
 {
- "version": 52,
+ "version": 53,
  "base": "0.46",
- "size": 737360,
- "sha256": "dcfb5f8f7597846f9df6e8a48ff5b980b0e701c921c76c414aa74b8ecbacd54b",
+ "size": 790752,
+ "sha256": "b283d755e3055eb606f6ff80bf037b4d73d059cf8e9aba8755cc08b68207d47c",
  "news": [
-  "New call: a street race. Roll in quietly to catch them at the line, or chase one of them. Ask for spikes with E.",
-  "New call: a prisoner got away from his van. Ask the driver, then find him.",
-  "Fixed: a fence went through a house in the suburbs."
+  "Fixed: the view went through the ceiling in the station, the supermarket and the shops.",
+  "Fixed: it rained inside the three shops on Harbor St."
  ]
 }
