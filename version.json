@@ -1,11 +1,10 @@
 {
- "version": 49,
+ "version": 50,
  "base": "0.46",
- "size": 501948,
- "sha256": "fc33d99d8bcf83ee405762fc7170de766a36cac63ee6601043c9c85ac696e8d5",
+ "size": 506584,
+ "sha256": "741f605acbfec6ea6dc15c4c99238c38c871ab40d4c7456405ace0b028196d52",
  "news": [
-  "Houses: you now look through your own eyes. C switches to the view from behind.",
-  "Your body and the camera stay together.",
-  "No more getting caught on door frames, furniture and stairs."
+  "Houses: you now see your hands, flashlight, gun and taser.",
+  "The view from behind no longer jumps near walls in houses."
  ]
 }
