@@ -1,10 +1,12 @@
 {
- "version": 53,
+ "version": 54,
  "base": "0.46",
- "size": 790752,
- "sha256": "b283d755e3055eb606f6ff80bf037b4d73d059cf8e9aba8755cc08b68207d47c",
+ "size": 962040,
+ "sha256": "15c1fde3e3dd551e9e43e0c356ff4e259bec8a03ed0e74bc70ea51df053a34d0",
  "news": [
-  "Fixed: the view went through the ceiling in the station, the supermarket and the shops.",
-  "Fixed: it rained inside the three shops on Harbor St."
+  "New calls: a silent alarm, a fight outside the new bar on Canal St, and a loose dog.",
+  "Every call now shows what to do next, on the pager and in your notebook.",
+  "R hands a call you're on to a spare unit. No call can get stuck anymore.",
+  "Fixed: a racer who got away kept the call open, and the lost man can go home even next to the station."
  ]
 }
