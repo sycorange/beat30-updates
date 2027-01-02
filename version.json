@@ -1,9 +1,11 @@
 {
- "version": 57,
+ "version": 58,
  "base": "0.46",
- "size": 9707544,
- "sha256": "4b459be752677cb0654b6efe0a9f6527b3f899bc716c0623f02626dced24aa80",
+ "size": 9715920,
+ "sha256": "ff1101e3e2ad810c4498952439b779e01ad4787ad065720ef8de18d900e81b00",
  "news": [
-  "Developer mode: a new sky and new light to try out. Nothing else changed"
+  "New light: a real sunset on your drive to work, moon, stars and clouds",
+  "People and cars throw shadows under the street lamps",
+  "Options has a Light switch for slower PCs"
  ]
 }
