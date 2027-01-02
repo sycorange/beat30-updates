@@ -1,9 +1,13 @@
 {
- "version": 55,
+ "version": 56,
  "base": "0.46",
- "size": 998164,
- "sha256": "f59c556a5b03d629d7802525e8bcadd6f770375b5b8d272052c8ce70b3880e4f",
+ "size": 9690780,
+ "sha256": "b6d9e989e38ec81dcfc90eee553dd630d58d845df6e168344cedf47f2f31e748",
  "news": [
-  "New tools for testing the game. Nothing else changed"
+  "Houses: stairs with a closed side and a proper rail",
+  "Real sinks, bath mats next to the tub, washers that look right",
+  "TVs in houses work",
+  "Front and back doors look right from the inside",
+  "No more flickering papers"
  ]
 }
