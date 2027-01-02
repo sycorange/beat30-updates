@@ -1,11 +1,11 @@
 {
- "version": 58,
+ "version": 59,
  "base": "0.46",
- "size": 9715920,
- "sha256": "ff1101e3e2ad810c4498952439b779e01ad4787ad065720ef8de18d900e81b00",
+ "size": 9717760,
+ "sha256": "5b619791d1520a9ba7105e35f30beb84ef81c39557a1a963959d641ba932d0a0",
  "news": [
-  "New light: a real sunset on your drive to work, moon, stars and clouds",
-  "People and cars throw shadows under the street lamps",
-  "Options has a Light switch for slower PCs"
+  "Changed what the storm does to the graphics card, to stop the crash when the weather changes",
+  "If the graphics card stops anyway, the next start uses the simple light and tells you",
+  "Developer menu, page Light: Storm check"
  ]
 }
