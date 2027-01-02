@@ -1,12 +1,12 @@
 {
- "version": 63,
+ "version": 64,
  "base": "0.46",
- "size": 16565860,
- "sha256": "a33dac3ef99de837e7a8085c16ff5c7cb420633b91395537d821f4c8113c72ae",
+ "size": 16570004,
+ "sha256": "c52e799bfb7c29b12a457727962667319101d29e57ea11cab9a6328098311000",
  "news": [
-  "Tidy yards: matching bushes and hedges in beds of earth",
-  "Driveways, paths and garages are where they belong",
-  "A delivery lane behind Fairlow's, and back roads to the houses between the trees",
-  "From 0.62: the Harbor Diner and Vinnie's Corner Store are open, walk in"
+  "A new street behind the clinic: Tide St, with parking, to Honest Sal's and Big Mike's",
+  "Union Ave, Harbor St and Mill St go on out of town",
+  "The church stands on its own lawn",
+  "A tidy container yard at the port"
  ]
 }
