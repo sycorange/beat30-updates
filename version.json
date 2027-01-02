@@ -1,11 +1,13 @@
 {
- "version": 61,
+ "version": 62,
  "base": "0.46",
- "size": 9878124,
- "sha256": "f0354538d7e4996f46d89bb06b607d4ad8d8d6d94ff8fe4f531d7cc3e76ed02e",
+ "size": 16561876,
+ "sha256": "4a2bb94ff68f13ff95b47363fa6aac4f227ddadf339cc13632280111b65138d5",
  "news": [
-  "The Harbor Diner is a real chrome diner now, with neon",
-  "Vinnie's Corner Store: brick, like its neighbors",
-  "The hospital has an ambulance driveway and a parking lot that makes sense"
+  "The Harbor Diner is open: walk in, people eat, cooks work and the waitress serves",
+  "Vinnie's Corner Store is open and full of real products",
+  "See-through windows at the laundromat and Hollin Mart",
+  "New office, warehouse and apartment buildings, a pool at the motel, and better street corners",
+  "Many fixes: flicker, black squares, signs, parking spots and back doors"
  ]
 }
