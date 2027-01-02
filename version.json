@@ -1,12 +1,9 @@
 {
- "version": 54,
+ "version": 55,
  "base": "0.46",
- "size": 962040,
- "sha256": "15c1fde3e3dd551e9e43e0c356ff4e259bec8a03ed0e74bc70ea51df053a34d0",
+ "size": 998164,
+ "sha256": "f59c556a5b03d629d7802525e8bcadd6f770375b5b8d272052c8ce70b3880e4f",
  "news": [
-  "New calls: a silent alarm, a fight outside the new bar on Canal St, and a loose dog.",
-  "Every call now shows what to do next, on the pager and in your notebook.",
-  "R hands a call you're on to a spare unit. No call can get stuck anymore.",
-  "Fixed: a racer who got away kept the call open, and the lost man can go home even next to the station."
+  "New tools for testing the game. Nothing else changed"
  ]
 }
