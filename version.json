@@ -1,11 +1,14 @@
 {
- "version": 59,
+ "version": 60,
  "base": "0.46",
- "size": 9717760,
- "sha256": "5b619791d1520a9ba7105e35f30beb84ef81c39557a1a963959d641ba932d0a0",
+ "size": 9859796,
+ "sha256": "82f3dd5159f0e5a5fdfb95aca98d9b6c48f16724c38eb819790cb8e9536c089e",
  "news": [
-  "Changed what the storm does to the graphics card, to stop the crash when the weather changes",
-  "If the graphics card stops anyway, the next start uses the simple light and tells you",
-  "Developer menu, page Light: Storm check"
+  "Trees in the whole town match now",
+  "Houses: railings upstairs are on the right side, and the wall by the stairs fits",
+  "Your apartment is bigger, with even wallpaper",
+  "Police station: no more flickering, a badge on the podium",
+  "Parked cars, parking spaces, garage ramps, the corner store and signs fixed",
+  "Snow is ready before the loading screen goes away"
  ]
 }
