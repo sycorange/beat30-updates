@@ -1,13 +1,9 @@
 {
- "version": 56,
+ "version": 57,
  "base": "0.46",
- "size": 9690780,
- "sha256": "b6d9e989e38ec81dcfc90eee553dd630d58d845df6e168344cedf47f2f31e748",
+ "size": 9707544,
+ "sha256": "4b459be752677cb0654b6efe0a9f6527b3f899bc716c0623f02626dced24aa80",
  "news": [
-  "Houses: stairs with a closed side and a proper rail",
-  "Real sinks, bath mats next to the tub, washers that look right",
-  "TVs in houses work",
-  "Front and back doors look right from the inside",
-  "No more flickering papers"
+  "Developer mode: a new sky and new light to try out. Nothing else changed"
  ]
 }
