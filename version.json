@@ -1,14 +1,11 @@
 {
- "version": 60,
+ "version": 61,
  "base": "0.46",
- "size": 9859796,
- "sha256": "82f3dd5159f0e5a5fdfb95aca98d9b6c48f16724c38eb819790cb8e9536c089e",
+ "size": 9878124,
+ "sha256": "f0354538d7e4996f46d89bb06b607d4ad8d8d6d94ff8fe4f531d7cc3e76ed02e",
  "news": [
-  "Trees in the whole town match now",
-  "Houses: railings upstairs are on the right side, and the wall by the stairs fits",
-  "Your apartment is bigger, with even wallpaper",
-  "Police station: no more flickering, a badge on the podium",
-  "Parked cars, parking spaces, garage ramps, the corner store and signs fixed",
-  "Snow is ready before the loading screen goes away"
+  "The Harbor Diner is a real chrome diner now, with neon",
+  "Vinnie's Corner Store: brick, like its neighbors",
+  "The hospital has an ambulance driveway and a parking lot that makes sense"
  ]
 }
