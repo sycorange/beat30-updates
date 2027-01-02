@@ -1,13 +1,12 @@
 {
- "version": 62,
+ "version": 63,
  "base": "0.46",
- "size": 16561876,
- "sha256": "4a2bb94ff68f13ff95b47363fa6aac4f227ddadf339cc13632280111b65138d5",
+ "size": 16565860,
+ "sha256": "a33dac3ef99de837e7a8085c16ff5c7cb420633b91395537d821f4c8113c72ae",
  "news": [
-  "The Harbor Diner is open: walk in, people eat, cooks work and the waitress serves",
-  "Vinnie's Corner Store is open and full of real products",
-  "See-through windows at the laundromat and Hollin Mart",
-  "New office, warehouse and apartment buildings, a pool at the motel, and better street corners",
-  "Many fixes: flicker, black squares, signs, parking spots and back doors"
+  "Tidy yards: matching bushes and hedges in beds of earth",
+  "Driveways, paths and garages are where they belong",
+  "A delivery lane behind Fairlow's, and back roads to the houses between the trees",
+  "From 0.62: the Harbor Diner and Vinnie's Corner Store are open, walk in"
  ]
 }
